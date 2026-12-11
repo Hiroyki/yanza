@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Yanza: blokir iklan dan pelacak di Chrome">
+  <a href="https://github.com/Hiroyki/yanza/releases/latest"><img src="docs/banner.svg" width="100%" alt="Yanza: blokir iklan dan pelacak di Chrome"></a>
 </p>
 
 <p align="center">
@@ -28,9 +28,9 @@
 <br>
 
 <p align="center">
-  <img src="docs/compare.png" alt="Liputan6 tanpa Yanza penuh banner iklan, dengan Yanza bersih">
+  <img src="docs/demo.gif" width="760" alt="Animasi: halaman Liputan6 tanpa Yanza penuh banner iklan, lalu bersih setelah Yanza aktif">
 </p>
-<p align="center"><sub>Halaman depan Liputan6, diambil pada hari yang sama: tanpa Yanza (kiri) dan dengan Yanza (kanan).</sub></p>
+<p align="center"><sub>Halaman depan Liputan6 di hari yang sama. Label biru: dengan Yanza. Label merah: tanpa Yanza.</sub></p>
 
 ## Fitur
 
@@ -64,8 +64,16 @@
 Klik ikon Yanza di toolbar untuk membuka popup.
 
 <p align="center">
+  <img src="docs/popups.gif" width="300" alt="Animasi popup Yanza berganti dari aktif, dijeda di satu situs, sampai mati">
+</p>
+
+<details>
+<summary><b>Lihat ketiga tampilan sekaligus</b></summary>
+<br>
+<p align="center">
   <img src="docs/popups.png" width="760" alt="Popup Yanza: aktif, dijeda di satu situs, dan mati">
 </p>
+</details>
 
 | Tampilan | Arti |
 | --- | --- |
