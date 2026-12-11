@@ -1,0 +1,7 @@
+*.zip
+*.crx
+prof*/
+_metadata/
+docs/*.tmp
+*.tmp
+.DS_Store

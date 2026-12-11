@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yanza settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header class="head">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="" width="28" height="28">
+        <h1>Yanza</h1>
+      </div>
+      <p class="note">Everything stays in this browser. Nothing is sent anywhere.</p>
+      <dl class="stats">
+        <div><dt>Blocked all time</dt><dd id="total">0</dd></div>
+        <div><dt>Paused sites</dt><dd id="pausedCount">0</dd></div>
+        <div><dt>Your rules</dt><dd id="ruleCount">0</dd></div>
+      </dl>
+    </header>
+
+    <section>
+      <label class="row">
+        <span class="txt"><b>Block ads</b><small id="masterSub">On for every site except the ones you pause.</small></span>
+        <input type="checkbox" id="enabled" class="toggle">
+      </label>
+    </section>
+
+    <section>
+      <h2>Filter lists</h2>
+      <p class="hint">Turn a list off if a site breaks.</p>
+      <label class="row">
+        <span class="txt"><b>Ad networks</b><small>Requests to known ad servers</small></span>
+        <input type="checkbox" id="useAds" class="toggle">
+      </label>
+      <label class="row">
+        <span class="txt"><b>Trackers</b><small>Analytics and tracking pixels</small></span>
+        <input type="checkbox" id="useTrackers" class="toggle">
+      </label>
+      <label class="row">
+        <span class="txt"><b>Ad scripts</b><small>Ad files and endpoints on normal sites</small></span>
+        <input type="checkbox" id="usePaths" class="toggle">
+      </label>
+    </section>
+
+    <section>
+      <h2>Paused sites</h2>
+      <p class="hint">Ads are allowed here. Pause a site from the popup.</p>
+      <ul class="chips" id="pausedList"></ul>
+      <p class="empty" id="pausedEmpty">No paused sites.</p>
+    </section>
+
+    <section>
+      <h2>Block a domain</h2>
+      <p class="hint">Blocks the domain and all its subdomains.</p>
+      <form class="add" id="domainForm">
+        <input id="domain" placeholder="ads.example.com" autocomplete="off" spellcheck="false" aria-label="Domain to block">
+        <button type="submit">Add</button>
+      </form>
+      <ul class="chips" id="domainList"></ul>
+    </section>
+
+    <section>
+      <h2>Hide elements everywhere</h2>
+      <p class="hint">CSS selectors hidden on every site. For one site, use “Block an element” in the popup.</p>
+      <form class="add" id="selectorForm">
+        <input id="selector" placeholder=".promo-banner" autocomplete="off" spellcheck="false" aria-label="CSS selector to hide">
+        <button type="submit">Add</button>
+      </form>
+      <ul class="chips" id="selectorList"></ul>
+    </section>
+
+    <section>
+      <h2>Backup</h2>
+      <p class="hint">Move your settings to another browser, or start fresh.</p>
+      <div class="actions">
+        <button class="btn" id="export" type="button">Export</button>
+        <button class="btn" id="importBtn" type="button">Import</button>
+        <button class="btn danger" id="reset" type="button">Reset counters and switches</button>
+      </div>
+      <input type="file" id="file" accept="application/json" hidden>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="options.js"></script>
+</body>
+</html>

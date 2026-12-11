@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Yanza</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="is-on">
+  <header class="top">
+    <div class="brand">
+      <span class="logo"><img id="mascot" src="icons/icon128.png" alt="" width="34" height="34" tabindex="0"></span>
+      <b>Yanza</b>
+    </div>
+    <button class="icon-btn" id="options" type="button" title="Settings" aria-label="Settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.7 7.7 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.7 7.7 0 0 0-1.7 1l-2.5-1-2 3.5L6.5 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.7 7.7 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.7 7.7 0 0 0 1.7-1l2.5 1 2-3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </header>
+
+  <section class="hero">
+    <b id="count">0</b>
+    <span id="countLabel">ads blocked here</span>
+    <p class="pill"><span class="dot" aria-hidden="true"></span><span id="status">Protected</span><span class="sep">·</span><img id="fav" alt="" width="12" height="12" hidden><span id="host">this page</span></p>
+  </section>
+
+  <section class="card">
+    <button class="row" id="switch" type="button" role="switch" aria-checked="true" aria-label="Ad blocking everywhere">
+      <b id="pwLabel">Ad blocking</b>
+      <span class="sw" aria-hidden="true"></span>
+    </button>
+    <label class="row" id="siteRow">
+      <b id="siteTitle">This site</b>
+      <input type="checkbox" class="toggle" id="siteToggle" checked>
+    </label>
+    <button class="row" id="pick" type="button">
+      <b>Block an element</b>
+      <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </section>
+
+  <!-- Kept for popup.js; not shown in the compact layout. -->
+  <div class="spare" hidden>
+    <span id="pwSub"></span><span id="siteSub"></span><span id="hidden">0</span><span id="total">0</span>
+  </div>
+
+  <footer class="foot">
+    <span class="tip" id="tip"></span>
+    <span class="toast" id="toast" role="status" aria-live="polite"></span>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
