@@ -7,6 +7,10 @@
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-1f6bff">
   <img alt="Chrome 111+" src="https://img.shields.io/badge/Chrome-111%2B-1f6bff">
   <a href="LICENSE"><img alt="Lisensi MIT" src="https://img.shields.io/badge/lisensi-MIT-1f6bff"></a>
+  <a href="https://github.com/Hiroyki/yanza/commits/main"><img alt="Commit terakhir" src="https://img.shields.io/github/last-commit/Hiroyki/yanza?label=update&color=6a4bff"></a>
+  <img alt="Ukuran kode" src="https://img.shields.io/github/languages/code-size/Hiroyki/yanza?label=ukuran&color=6a4bff">
+  <img alt="Tidak mengirim data" src="https://img.shields.io/badge/kirim%20data-tidak%20ada-16a34a">
+  <img alt="Buatan Indonesia" src="https://img.shields.io/badge/buatan-Indonesia-e11d48">
 </p>
 
 <p align="center">
@@ -20,6 +24,7 @@
 
 <p align="center">
   <a href="#pasang-dalam-1-menit">Cara pasang</a> ·
+  <a href="#youtube-tetap-mulus">YouTube</a> ·
   <a href="#cara-pakai">Cara pakai</a> ·
   <a href="#masalah-umum">Masalah umum</a> ·
   <a href="CHANGELOG.md">Riwayat versi</a>
@@ -28,11 +33,23 @@
 <br>
 
 <p align="center">
+  <img src="docs/stats.svg" width="100%" alt="530+ domain iklan, 55+ pelacak, 0 akun dan server, 100% data tetap di browser">
+</p>
+
+<p align="center">
   <img src="docs/demo.gif" width="760" alt="Animasi: halaman Liputan6 tanpa Yanza penuh banner iklan, lalu bersih setelah Yanza aktif">
 </p>
 <p align="center"><sub>Halaman depan Liputan6 di hari yang sama. Label biru: dengan Yanza. Label merah: tanpa Yanza.</sub></p>
 
 ## Fitur
+
+<p align="center">
+  <img src="docs/features.svg" width="100%" alt="Fitur Yanza: blokir iklan, blokir pelacak, kotak iklan hilang, iklan YouTube, YouTube mulus, pilih elemen, jeda per situs, ringan">
+</p>
+
+<details>
+<summary><b>Penjelasan tiap fitur</b></summary>
+<br>
 
 | | |
 | --- | --- |
@@ -45,7 +62,13 @@
 | **Jeda per situs** | Matikan Yanza di satu situs saja kalau situsnya bermasalah. |
 | **Ringan** | Halaman dengan ribuan iklan tetap lancar, tidak ngefreeze. |
 
+</details>
+
 ## Pasang dalam 1 menit
+
+<p align="center">
+  <img src="docs/install.svg" width="100%" alt="Lima langkah pasang: unduh zip, ekstrak, Developer mode, Load unpacked, muat ulang tab">
+</p>
 
 1. Buka [Releases](https://github.com/Hiroyki/yanza/releases/latest), unduh **`Yanza-1.0.0.zip`**.
 2. Ekstrak ke folder tetap. Jangan dipindah atau dihapus, karena Chrome membaca ekstensinya dari folder itu.
@@ -58,6 +81,15 @@
 > Chrome akan bilang ekstensi ini bukan dari Web Store. Itu normal untuk pemasangan manual. Yanza juga jalan di Edge, Brave, dan Opera (Chromium 111 ke atas).
 
 **Update ke versi baru:** hapus Yanza lama di `chrome://extensions`, ekstrak zip baru, **Load unpacked** lagi, lalu muat ulang tab.
+
+## YouTube tetap mulus
+
+YouTube kadang memunculkan pesan **"Ad blockers are not allowed"** yang bikin layar burem, video berhenti, dan halaman tidak bisa di-scroll. Yanza menutup pesan itu lewat dialog YouTube sendiri, jadi semuanya langsung normal lagi.
+
+<p align="center">
+  <img src="docs/youtube.svg" width="760" alt="Animasi: pesan anti-adblock muncul dan mengunci scroll, lalu Yanza menutupnya dan video lanjut">
+</p>
+<p align="center"><sub>Ilustrasi alur, bukan rekaman layar YouTube.</sub></p>
 
 ## Cara pakai
 
@@ -176,3 +208,11 @@ flowchart LR
 Logo Yanza milik pemilik proyek. Daftar domain ditulis sendiri dari pengetahuan umum tentang server iklan, tidak disalin dari pemblokir lain. Tampilan memakai font sistem.
 
 Kode berlisensi [MIT](LICENSE).
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/Hiroyki/yanza/releases/latest"><img alt="Unduh Yanza" src="https://img.shields.io/badge/Unduh-Yanza%201.0.0-1f6bff?style=for-the-badge"></a>
+  <a href="https://github.com/Hiroyki/yanza/stargazers"><img alt="Kasih bintang" src="https://img.shields.io/github/stars/Hiroyki/yanza?style=for-the-badge&label=kasih%20bintang&color=f59e0b"></a>
+</p>
+<p align="center"><sub>Kalau Yanza bikin browsing lebih tenang, kasih bintang biar makin banyak yang tahu.</sub></p>
