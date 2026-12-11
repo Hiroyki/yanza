@@ -1,0 +1,14 @@
+name: Ide fitur
+description: Usul fitur baru atau situs yang perlu aturan khusus
+labels: [enhancement]
+body:
+  - type: textarea
+    id: ide
+    attributes:
+      label: Idenya apa?
+    validations:
+      required: true
+  - type: input
+    id: situs
+    attributes:
+      label: Situs terkait (kalau ada)

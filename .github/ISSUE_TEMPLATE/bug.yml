@@ -1,0 +1,36 @@
+name: Laporan bug
+description: Ada yang tidak jalan atau situs jadi rusak
+labels: [bug]
+body:
+  - type: input
+    id: situs
+    attributes:
+      label: Situs
+      description: Alamat halaman yang bermasalah
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: textarea
+    id: masalah
+    attributes:
+      label: Apa yang terjadi?
+      description: Ceritakan singkat, dan apa yang seharusnya terjadi
+    validations:
+      required: true
+  - type: checkboxes
+    id: cek
+    attributes:
+      label: Sudah dicoba
+      options:
+        - label: Tab sudah dimuat ulang setelah pasang atau update
+        - label: Masalahnya hilang kalau Yanza dijeda di situs ini
+  - type: input
+    id: versi
+    attributes:
+      label: Versi Yanza dan browser
+      placeholder: Yanza 1.0.0, Chrome 131
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Seret gambar ke sini
